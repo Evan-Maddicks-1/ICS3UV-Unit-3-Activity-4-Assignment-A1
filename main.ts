@@ -1,31 +1,37 @@
+/**
+* @author Evan Maddicks
+* @version 1.0.0
+* @date 2025-11-18
+* @fileoverview this program calculates the cost of bolts, nuts and washers
+*/
 //constants
-const bolt = 10;
-const nut = 5;
-const washer = 3;
+const bolt = 10
+const nut = 5
+const washer = 3
 
-// Get user input
-let bolts = Number(prompt("How many bolts would you like to purchase? "));
-let nuts = Number(prompt("How many nuts would you like to purchase? "));
-let washers = Number(prompt("How many washers would you like to purchase? "));
+//user input
+let bolts = Number(prompt("How many bolts would you like to purchase? "))
+let nuts = Number(prompt("How many nuts would you like to purchase? "))
+let washers = Number(prompt("How many washers would you like to purchase? "))
 
-// Print quantities
-console.log("Number of bolts:\t\t" + bolts);
-console.log("Number of nuts:\t\t" + nuts);
-console.log("Number of washers:\t" + washers);
+//print quantity
+console.log("Number of bolts:\t\t" + bolts)
+console.log("Number of nuts:\t\t" + nuts)
+console.log("Number of washers:\t" + washers)
 
-// Order checking using IF, ELSE IF, and ELSE
+//order checking with if statements
 if (nuts < bolts) {
-  console.log("Check the Order - not enough nuts for the bolts you purchased.");
+  console.log("Check the Order - not enough nuts for the bolts you purchased.")
 }
 else if (washers < bolts) {
-  console.log("Check the Order - not enough washers for the bolts you purchased.");
+  console.log("Check the Order - not enough washers for the bolts you purchased.")
 }
 else {
-  console.log("Order is OK.");
+  console.log("Order is OK.")
 }
 
 //calculate total cost
-let totalCost = bolts * bolt + nuts * nut + washers * washer;
+let totalCost = bolts * bolt + nuts * nut + washers * washer
 
 //total cost
-console.log("Your total cost of the order is " + totalCost + " cents.");
+console.log("Your total cost of the order is " + totalCost + " cents.")
