@@ -31,7 +31,7 @@ else {
 }
 
 //calculate total cost
-let totalCost = bolts * bolt + nuts * nut + washers * washer
+const totalCost = bolts * bolt + nuts * nut + washers * washer
 
 //total cost
 console.log("Your total cost of the order is " + totalCost + " cents.")
