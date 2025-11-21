@@ -10,9 +10,9 @@ const nut = 5
 const washer = 3
 
 //user input
-let bolts = Number(prompt("How many bolts would you like to purchase? "))
-let nuts = Number(prompt("How many nuts would you like to purchase? "))
-let washers = Number(prompt("How many washers would you like to purchase? "))
+const bolts = Number(prompt("How many bolts would you like to purchase? "))
+const nuts = Number(prompt("How many nuts would you like to purchase? "))
+const washers = Number(prompt("How many washers would you like to purchase? "))
 
 //print quantity
 console.log("Number of bolts:\t\t" + bolts)
